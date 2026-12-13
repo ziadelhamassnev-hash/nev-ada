@@ -8,9 +8,9 @@ Your bedroom studio starts with a cassette and one Note per tap. Pick a track, c
 
 ## Side A · Find the beat
 
-1. **Pick your tape.** Start with Lucy Bedroque’s *THE 9TH CIRCLE*, or jump straight to any of the 15 featured tracks in the jukebox.
+1. **Pick your tape.** Choose from 43 recordings by Lucy Bedroque and slayr, including their collaborations.
 2. **Press Space or tap the cassette.** Watch the ◆ beat light. A **PERFECT** hit builds your combo and earns extra Notes.
-3. **Build the studio.** A Better Mouse makes each tap worth more. A Metronome earns Notes between taps. Save up for new gear and the six-track Studio Tapes collection.
+3. **Build the studio.** A Better Mouse makes each tap worth more. A Metronome earns Notes between taps. Save up for new gear.
 
 ## Side B · Cut a record
 
@@ -19,7 +19,7 @@ Move from **Bedroom → Garage → Studio → Arena** as your earnings grow. At 
 <details>
 <summary><strong>♫ Bring your own music</strong></summary>
 
-Open **Jukebox → Add music**, choose a Studio Tape slot, and select an audio file. Enter the tempo in BPM and the time of the first downbeat in seconds. Save the track and press Play. **Restore synth** brings the original loop back.
+Open **Jukebox → Add music**, choose a jukebox slot, and select an audio file. Enter the tempo in BPM and the time of the first downbeat in seconds. Save the track and press Play. **Restore recording** brings the original song back.
 
 Imported tracks and progress are saved in your browser. The main site and the mirror each have their own save.
 
